@@ -1,0 +1,8 @@
+{
+  "customers": [
+    {"name": "Customer A", "messages": [{"role": "customer", "text": "Please quote 100 pcs. Can you deliver in May?"}, {"role": "sales", "text": "I will confirm the configuration."}]},
+    {"name": "Customer B", "messages": [{"role": "customer", "text": "Just checking your catalog."}]},
+    {"name": "Customer C", "messages": [{"role": "customer", "text": "Please send the invoice and payment details today."}]}
+  ]
+}
+
